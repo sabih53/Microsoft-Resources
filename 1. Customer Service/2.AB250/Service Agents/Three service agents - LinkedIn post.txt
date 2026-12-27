@@ -1,0 +1,20 @@
+Dynamics 365 has three service agents that are easy to mix up. Here is how I keep them apart.
+
+Each one answers a different question:
+
+1. Customer Intent Agent: What does the customer want?
+It learns the reasons from past interactions and builds a library of intents you can review and approve.
+
+2. Quality Evaluation Agent: How well was this handled?
+It scores cases and conversations against your criteria, then writes a summary and next steps.
+
+3. Quality Assurance Agent: Is something going wrong right now?
+It watches live conversations, alerts supervisors and nudges representatives while there is still time to help.
+
+A simple way to remember the two quality agents: Evaluation is the examiner who marks the work. Assurance is the coach who watches the game.
+
+I put together 9 short slides covering what each agent does, its building blocks and how to set it up.
+
+Which of the three would help your team most?
+
+#Dynamics365 #ContactCenter #CustomerService #MicrosoftCopilot #AB250

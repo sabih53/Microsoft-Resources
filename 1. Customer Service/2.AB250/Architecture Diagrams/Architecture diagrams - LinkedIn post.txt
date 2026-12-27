@@ -1,0 +1,36 @@
+Attach "linkedin-diagram-cheat-sheet.png" to this post.
+
+Most architecture diagrams fail for one reason: they try to answer everyone's question at once.
+
+Start with the question, then pick the diagram:
+
+🔹 What's in and out of scope? → Solution context
+🔹 Which capabilities do we need? → Conceptual architecture
+🔹 What must it do? → Functional architecture
+🔹 How do the parts relate? → Logical architecture
+🔹 Which services and APIs? → Technical architecture
+🔹 Where does it run? → Physical architecture
+
+🔸 What are the steps? → Process flow
+🔸 What if conditions differ? → Flowchart
+🔸 Who does each step? → Swimlane
+🔸 In what order do systems talk? → Sequence diagram
+
+🔹 How are records related? → ERD
+🔹 Where does data move? → Data flow diagram
+🔹 Which systems connect? → Integration architecture
+🔹 Who can reach what? → Security architecture
+
+🔸 How do changes reach production? → Deployment and ALM
+🔸 What must come first? → Dependency diagram
+
+And where they usually live:
+📘 Solution Architecture Document: why it's shaped this way
+📙 FDD: what it will do
+📗 TDD: how we'll build and run it
+
+My rule of thumb: one diagram, one question, one audience.
+
+Which diagram do you think is most underused on projects?
+
+#Dynamics365 #SolutionArchitecture #ContactCenter #PowerPlatform #EnterpriseArchitecture

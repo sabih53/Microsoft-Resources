@@ -1,0 +1,115 @@
+1
+00:00:00,600 --> 00:00:05,959
+Maya: I'm Maya. I run a support center, and every Monday at 10 AM, everyone calls at once.
+
+2
+00:00:07,700 --> 00:00:10,101
+Maya: I don't have enough people, so customers wait.
+
+3
+00:00:10,850 --> 00:00:14,227
+Maya: By 4 PM it's quiet, and my team has nothing to do.
+
+4
+00:00:15,050 --> 00:00:17,274
+Maya: I'm always guessing. Alex, can you help?
+
+5
+00:00:17,654 --> 00:00:21,378
+Alex: Yes. Let's stop guessing, and fix this one problem at a time.
+
+6
+00:00:22,400 --> 00:00:24,756
+Maya: First, I never know how many calls are coming.
+
+7
+00:00:25,136 --> 00:00:26,884
+Alex: Then let's start with a forecast.
+
+8
+00:00:27,650 --> 00:00:31,104
+Alex: The system looks at past Mondays, and predicts the next one.
+
+9
+00:00:32,900 --> 00:00:37,007
+Maya: So I'll get 120 calls at 10 AM. Now I can see it coming!
+
+10
+00:00:38,150 --> 00:00:41,002
+Maya: But there's another problem. How many people do I need?
+
+11
+00:00:41,382 --> 00:00:43,707
+Alex: Okay. Now let's make a capacity plan.
+
+12
+00:00:44,450 --> 00:00:46,481
+Alex: One call takes about 6 minutes,
+
+13
+00:00:46,861 --> 00:00:49,377
+Alex: so one person can take 10 calls an hour.
+
+14
+00:00:49,757 --> 00:00:52,713
+Alex: For 120 calls, that's 12 people.
+
+15
+00:00:53,900 --> 00:00:55,539
+Maya: But nobody can talk nonstop.
+
+16
+00:00:55,919 --> 00:00:59,893
+Alex: Right. So we add cover for breaks and time off. That makes 19.
+
+17
+00:01:01,250 --> 00:01:03,990
+Maya: Good. But who works when? I still do that by hand.
+
+18
+00:01:04,370 --> 00:01:06,505
+Alex: Now let's build the shifts in the system.
+
+19
+00:01:07,550 --> 00:01:11,396
+Alex: Everyone gets a clear shift, with lunch and training already in it.
+
+20
+00:01:13,850 --> 00:01:16,901
+Maya: And lunches take turns, so the phones are always covered.
+
+21
+00:01:19,100 --> 00:01:21,953
+Maya: One more problem. What if the day doesn't go to plan?
+
+22
+00:01:22,333 --> 00:01:23,646
+Alex: Then we track it, live.
+
+23
+00:01:24,350 --> 00:01:29,246
+Alex: The plan says Michael is on calls, but that chair is empty. You see it right away.
+
+24
+00:01:30,650 --> 00:01:33,020
+Maya: So I ask David to step in. Solved!
+
+25
+00:01:35,900 --> 00:01:37,857
+Alex: Forecast, plan, schedule, track.
+
+26
+00:01:38,237 --> 00:01:41,063
+Alex: Put them together, and that's workforce management.
+
+27
+00:01:41,443 --> 00:01:44,671
+Alex: And it's all in Dynamics 365 Contact Center.
+
+28
+00:01:46,400 --> 00:01:50,215
+Maya: Now it's Monday, 10 AM again. The calls still come, but we're ready.
+
+29
+00:01:51,650 --> 00:01:53,446
+Alex: The right people, at the right time.

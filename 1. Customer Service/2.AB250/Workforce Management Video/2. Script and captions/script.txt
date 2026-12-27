@@ -1,0 +1,31 @@
+WORKFORCE MANAGEMENT VIDEO: SCRIPT
+
+[0:00] Maya: I'm Maya. I run a support center, and every Monday at 10 AM, everyone calls at once.
+[0:07] Maya: I don't have enough people, so customers wait.
+[0:10] Maya: By 4 PM it's quiet, and my team has nothing to do.
+[0:15] Maya: I'm always guessing. Alex, can you help?
+[0:17] Alex: Yes. Let's stop guessing, and fix this one problem at a time.
+[0:22] Maya: First, I never know how many calls are coming.
+[0:25] Alex: Then let's start with a forecast.
+[0:27] Alex: The system looks at past Mondays, and predicts the next one.
+[0:32] Maya: So I'll get 120 calls at 10 AM. Now I can see it coming!
+[0:38] Maya: But there's another problem. How many people do I need?
+[0:41] Alex: Okay. Now let's make a capacity plan.
+[0:44] Alex: One call takes about 6 minutes,
+[0:46] Alex: so one person can take 10 calls an hour.
+[0:49] Alex: For 120 calls, that's 12 people.
+[0:53] Maya: But nobody can talk nonstop.
+[0:55] Alex: Right. So we add cover for breaks and time off. That makes 19.
+[1:01] Maya: Good. But who works when? I still do that by hand.
+[1:04] Alex: Now let's build the shifts in the system.
+[1:07] Alex: Everyone gets a clear shift, with lunch and training already in it.
+[1:13] Maya: And lunches take turns, so the phones are always covered.
+[1:19] Maya: One more problem. What if the day doesn't go to plan?
+[1:22] Alex: Then we track it, live.
+[1:24] Alex: The plan says Michael is on calls, but that chair is empty. You see it right away.
+[1:30] Maya: So I ask David to step in. Solved!
+[1:35] Alex: Forecast, plan, schedule, track.
+[1:38] Alex: Put them together, and that's workforce management.
+[1:41] Alex: And it's all in Dynamics 365 Contact Center.
+[1:46] Maya: Now it's Monday, 10 AM again. The calls still come, but we're ready.
+[1:51] Alex: The right people, at the right time.

@@ -1,0 +1,50 @@
+POST 1: FOR THE SLIDE DECK (upload "Contact Center building blocks deck.pdf" as a document)
+
+Dynamics 365 Contact Center has a lot of features. It gets simpler when you ask one question about each part: what problem does it solve?
+
+I turned my AB-250 study notes into a short deck. It covers 10 building blocks, with one diagram for each.
+
+Swipe through to see:
+➡️ How a customer contact moves from channel to AI agent to the right person
+➡️ What happens inside unified routing, step by step
+➡️ How Copilot helping a representative differs from an AI agent talking to the customer
+➡️ How solved cases turn into reusable knowledge
+➡️ Where workforce management and proactive outreach fit in
+
+The last slide is a recap table for anyone else preparing for AB-250. It matches common topics to the block and exam area they belong to.
+
+This is my own study view, not official Microsoft material. If you work with the product, tell me what you would add or change.
+
+Which block do you find hardest to explain to a customer?
+
+#Dynamics365 #ContactCenter #AB250 #Copilot #CustomerService
+
+
+------------------------------------------------------------
+POST 2: FOR THE SINGLE DIAGRAM (attach "Contact Center building blocks.png")
+
+A contact center is more than phones and chat.
+
+While studying for Microsoft's AB-250 exam, I mapped Dynamics 365 Contact Center into 10 building blocks. For each one I asked: what problem does it solve?
+
+The path a customer follows:
+1. Channels: many ways to get in touch, one system
+2. AI self-service: simple questions answered first
+3. Unified routing: the right person, without manual sorting
+4. Representative workspace: everything about the customer in one place
+
+What supports that path:
+5. Copilot assist: less time reading history and writing replies
+6. Knowledge: solved cases become reusable answers
+7. Supervision and analytics: managers can see service quality
+8. Workforce management: the right number of people on shift
+9. Proactive engagement: reach customers before they have to call
+10. Platform and integration: data, telephony and CRM connected
+
+My takeaway: start with the problem, and the features are much easier to understand.
+
+The diagram is my own study view, not an official Microsoft architecture.
+
+Which block would you fix first in your contact center?
+
+#Dynamics365 #ContactCenter #CustomerService #Copilot #MicrosoftLearn

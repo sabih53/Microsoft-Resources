@@ -1,0 +1,16 @@
+What does workforce management actually do?
+
+Meet Maya, who runs a support center. Every Monday at 10 AM, everyone calls at once. By 4 PM, the team has nothing to do.
+
+So Maya asks Alex, a consultant, for help. They fix one problem at a time:
+
+1. How many calls are coming? Forecast them.
+2. How many people do I need? Make a capacity plan.
+3. Who works when? Build the shifts.
+4. What if the day changes? Track it live.
+
+Put those four together, and that's workforce management: the right people, at the right time. And it's all in Dynamics 365 Contact Center.
+
+Which of the four is hardest for your team?
+
+#Dynamics365 #ContactCenter #WorkforceManagement #CustomerService

@@ -1,0 +1,18 @@
+What is workforce management actually for?
+
+Picture a contact center on a Monday at 10 AM. Too few people, and customers wait. Too many, and the team has nothing to do.
+
+Workforce management finds the balance in four steps:
+
+1. Forecast: how many calls will come?
+2. Plan: how many people do we need?
+3. Schedule: who works, and when?
+4. Track: is the day going to plan?
+
+The right people, at the right time. That's it.
+
+I've been working through this in Dynamics 365 Contact Center while studying for AB-250, and this two-minute video is the simplest way I could find to explain it.
+
+How does your team plan for its busiest hour?
+
+#Dynamics365 #ContactCenter #WorkforceManagement #AB250 #CustomerService
